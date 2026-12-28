@@ -51,7 +51,7 @@ Você não precisa instalar nada nem rodar um servidor:
 
 1. Faça o download ou clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/textcompare-stats.git
+   git clone https://github.com/mariodelimadobr/app-textcompare-stats.git
    ```
 2. Abra o arquivo `index.html` da versão desejada diretamente no seu navegador.
 3. Cole os textos, arraste arquivos ou clique em **Compare!** para visualizar as diferenças.
